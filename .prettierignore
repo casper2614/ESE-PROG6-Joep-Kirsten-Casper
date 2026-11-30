@@ -1,0 +1,19 @@
+# PlatformIO build artifacts and libraries
+.pio/
+**/.pio/
+
+# Python virtual environments and caches
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+
+# Node dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# Secrets and logs
+.env
+*.log
