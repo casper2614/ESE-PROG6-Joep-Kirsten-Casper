@@ -3,7 +3,6 @@
 #include <WiFi.h>
 
 #include "config.hpp"
-#include "thermometer.h"
 
 WiFiClient wifi_client;
 PubSubClient mqtt_client(wifi_client);
