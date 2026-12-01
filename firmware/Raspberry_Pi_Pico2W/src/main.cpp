@@ -37,7 +37,7 @@ void onMqttMessage(char* topic, uint8_t* payload, unsigned int length) {
     Serial.print("]: ");
     Serial.println(message);
 
-    // Do something with the message..
+    // TODO(JACKAR710): Do something with the message..
 }
 
 void connectMqtt() {
