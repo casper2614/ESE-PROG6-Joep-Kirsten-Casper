@@ -2,7 +2,7 @@
 #include <PubSubClient.h>
 #include <WiFi.h>
 
-#include "config.hpp"
+#include "config.h"
 
 WiFiClient wifi_client;
 PubSubClient mqtt_client(wifi_client);
