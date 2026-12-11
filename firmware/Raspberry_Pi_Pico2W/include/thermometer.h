@@ -1,4 +1,5 @@
-#pragma once
+#ifndef THERMOMETER_H_
+#define THERMOMETER_H_
 
 // What should the thermometer do?
 class Thermometer {
@@ -12,3 +13,5 @@ public:
 
 private:
 };
+
+#endif // THERMOMETER_H_

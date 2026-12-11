@@ -3,25 +3,24 @@
         {
             "name": "Root (Docs & Shared)",
             "path": ".",
-            "settings": {
-                "files.exclude": {
-                    "Raspberry_Pi_Pico2W": true,
-                },
-            },
         },
         {
-            "name": "Raspberry Pi Pico 2W",
-            "path": "Raspberry_Pi_Pico2W",
+            "name": "Firmware: Raspberry Pi Pico 2W",
+            "path": "firmware/Raspberry_Pi_Pico2W",
         },
     ],
     "settings": {
         "files.exclude": {
+            "firmware": true,
+
             "**/.pio": true,
             "**/__pycache__": true,
             "**/.venv": true,
             "**/node_modules": true,
         },
         "search.exclude": {
+            "firmware": true,
+
             "**/.pio": true,
             "**/.venv": true,
             "**/node_modules": true,
