@@ -2,10 +2,7 @@
 
 ## Purpose and Scope
 
-This document defines the C++ coding standards for this project, adapted from the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for a student team setting. Adhering to these rules keeps the codebase consistent, prevents common C++ pitfalls, and simplifies code reviews.
-
-- **Target Language Standard:** C++17 / C++20 _(select the standard specified in your build config)_.
-- **Automated Formatting:** Run `clang-format --style=Google` (or use the repository's `.clang-format` file) before committing changes.
+This document defines the C++ coding standards for this project, adapted from the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) for a student team setting. Adhering to these rules keeps the codebase consistent, prevents common C++ pitfalls, and simplifies code reviews. `clang-format`(C/C++) and `prettier`(javascript/typescript/json) config files are already fully set up and present in the root of the repository.
 
 ## File and Project Organization
 
@@ -15,7 +12,7 @@ This document defines the C++ coding standards for this project, adapted from th
 project-root/
 ├── docs/
 ├── firmware/
-├	└──	some-board/
+├	└──	some-target/
 ├		├── include/	# Public header files (.h / .hpp)
 ├		├── src/  		# Implementation files (.cpp)
 ├		├── tests/  	# Unit test files (test_*.cpp)
@@ -32,7 +29,7 @@ project-root/
 
 ### Header Guards and Includes
 
-- Always use traditional header guards (`#ifndef PROJECT_PATH_FILE_H`) at the top of every `.h` / `.hpp` file.
+- Always use traditional header guards (`#ifndef PROJECT_PATH_FILE_H_`) at the top of every `.h` / `.hpp` file.
 - Order `#include` statements from most specific to most general:
     1. Corresponding header (in `sim_device.cpp`, include `"sim_device.h"` first)
     2. Project headers (`"student.h"`)
@@ -42,10 +39,10 @@ project-root/
 
 ## Formatting and Layout
 
-The formatters are configured in the root files: `.prettierrc.json` and `.clang-format` and `formatOnSave` is set to `true`.
+The formatters are configured in the root files: `.prettierrc.json` / `.clang-format`. `formatOnSave` is set to `true`.
 
 - **Indentation:** 4 spaces per indent level. Never use tabs.
-- **Line Length:** Maximum **100 characters** per line.
+- **Line Length:** Maximum **80 characters** per line.
 - **Braces:** Opening braces go on the same line (K&R / Attach style) for functions, classes, and control flow statements:
 
     ```cpp
@@ -109,7 +106,7 @@ The formatters are configured in the root files: `.prettierrc.json` and `.clang-
     | `TODO`   | Planned work, features, or improvements not yet implemented.                             | `// TODO(username): Add unit tests for disconnected device state.`      |
     | `NOTE`   | Important context, invariants, or non-obvious rationale worth keeping in mind.           | `// NOTE(username): Mutex must be locked before reading device_state_.` |
 
-    When using Visual Studio Code for development it is strongly advised to use the extension [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree). Keep in mind that additional setup in the User Settings might be needed for custom tags.
+    When using Visual Studio Code for development it is strongly advised to use the extension [Better Todo Tree](https://marketplace.visualstudio.com/items?itemName=FanaticPythoner.better-todo-tree). Keep in mind that additional setup in the User Settings might be needed for custom tags.
 
 ## Code Structure and Error Handling
 
