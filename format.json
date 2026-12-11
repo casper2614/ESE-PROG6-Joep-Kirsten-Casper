@@ -1,0 +1,25 @@
+{
+    "display_name": "Scenario",
+    "version": 1,
+    "entry_point": "start",
+    "states": [
+        {
+            "id": "start",
+            "display_name": "(1) Start state",
+            "vitals": {
+                "temp": 36.5,
+                "bpm": 105,
+                "_comment": "Add more vitals here"
+            },
+            "transition": {
+                "condition": {
+                    "type": "heart_rate",
+                    "value": "80",
+                    "timeout": 60,
+                    "fail_state": "fail"
+                },
+                "next_state": "skibidi"
+            }
+        }
+    ]
+}
